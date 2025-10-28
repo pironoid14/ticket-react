@@ -48,7 +48,6 @@ function Landing() {
   return (
     <Layout>
       <div className="hero">
-        <div className="decor-circle small" aria-hidden></div>
         <h1>Organize. Track. Resolve.</h1>
         <p>
           Simple ticket management for teams. Built as sample apps in React, Vue
